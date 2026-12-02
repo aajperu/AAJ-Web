@@ -9,6 +9,12 @@ window.AAJ_CONFIG = {
   "instagramUrl": "https://www.instagram.com/aaj.peru/",
   "slides": [
     {
+      "image": "assets/images/exposicion-vol-1-ingreso.webp",
+      "position": "50% 50%",
+      "caption": "Vista de sala de Exposición AAJ. Vol. 1",
+      "alt": "Ingreso a la exposición AAJ. Vol. 1, con arco de madera, pintura y nombres de los artistas."
+    },
+    {
       "image": "assets/images/clinica-2.webp",
       "position": "50% 34.84%",
       "caption": "Clínica de obra a cargo de Gaby Cepeda.",
@@ -37,12 +43,6 @@ window.AAJ_CONFIG = {
       "position": "85% 50%",
       "caption": "Vista de sala de Exposición AAJ. Vol. 1",
       "alt": "Vista de la exposición AAJ. Vol. 1, con una pintura y una escultura naranja en sala."
-    },
-    {
-      "image": "assets/images/exposicion-vol-1-ingreso.webp",
-      "position": "50% 50%",
-      "caption": "Vista de sala de Exposición AAJ. Vol. 1",
-      "alt": "Ingreso a la exposición AAJ. Vol. 1, con arco de madera, pintura y nombres de los artistas."
     }
   ]
 };
