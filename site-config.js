@@ -31,6 +31,18 @@ window.AAJ_CONFIG = {
       "position": "50% 49.93%",
       "caption": "Encuentro de articulación profesional.",
       "alt": "Participantes en el encuentro de articulación profesional de AAJ!."
+    },
+    {
+      "image": "assets/images/exposicion-vol-1-sala.webp",
+      "position": "85% 50%",
+      "caption": "Vista de sala de Exposición AAJ. Vol. 1",
+      "alt": "Vista de la exposición AAJ. Vol. 1, con una pintura y una escultura naranja en sala."
+    },
+    {
+      "image": "assets/images/exposicion-vol-1-ingreso.webp",
+      "position": "50% 50%",
+      "caption": "Vista de sala de Exposición AAJ. Vol. 1",
+      "alt": "Ingreso a la exposición AAJ. Vol. 1, con arco de madera, pintura y nombres de los artistas."
     }
   ]
 };
