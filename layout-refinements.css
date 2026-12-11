@@ -320,3 +320,25 @@
 /* Fotos: un píxel adicional respecto del borde anterior. */
 .curator-portrait, .slide-image-wrap { border-width: 2px; border-color: #1d1d1b; }
 .group-photo img { border: 1px solid #1d1d1b; }
+
+/* Memoria anual: enlace bajo el año, con la tipografía de Contacto. */
+.annual-report-link {
+  position: absolute; top: calc(100% + 8px); right: 0;
+  display: block; width: max-content;
+  color: var(--ink); background: transparent;
+  font-size: max(14px, calc(23.912 * var(--desktop-unit, 1px) - 3.2px));
+  font-weight: 300; line-height: 1.2;
+  text-decoration: underline; text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+@media (min-width: 721px) {
+  .edition-heading { height: calc(323 * var(--desktop-unit) + 16px); }
+}
+@media (max-width: 720px) {
+  .edition-heading { min-height: calc(clamp(440px, 137.4vw, 540px) + 36px); }
+  .year-tape { bottom: 51.5px; }
+  .annual-report-link {
+    left: 0; right: auto; max-width: calc(100vw - 2 * var(--gutter));
+    font-size: clamp(14px, 4.2vw, 18px);
+  }
+}
